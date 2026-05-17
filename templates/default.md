@@ -1,1 +1,1 @@
-Donne un avis franc et critique. Structure : forces, faiblesses, suggestions concrètes.
+Give honest, critical feedback. Structure: strengths, weaknesses, concrete suggestions.

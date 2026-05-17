@@ -1,10 +1,10 @@
 # askclaude
 
-Second avis Claude Code depuis le terminal. Pose une question, reçois une critique franche.
+Claude Code second opinion from the terminal. Ask a question, get honest critique.
 
 ## Installation
 
-**Prerequis :** Claude Code CLI installe (`npm i -g @anthropic-ai/claude-code`)
+**Prerequisite:** Claude Code CLI installed (`npm i -g @anthropic-ai/claude-code`)
 
 ```bash
 curl -sS https://raw.githubusercontent.com/pcx-wave/askclaude/main/askclaude > ~/.local/bin/askclaude
@@ -14,52 +14,51 @@ chmod +x ~/.local/bin/askclaude
 ## Usage
 
 ```bash
-askclaude review "que penses-tu de ce plan ?"
-askclaude quick "bug ici ?"
-askclaude review --file script.py "securite ?"
-askclaude review --git-diff 3 "review ces commits"
-cat plan.md | askclaude review "est-ce coherent ?"
+askclaude review "what do you think of this plan?"
+askclaude quick "any bug here?"
+askclaude review --file script.py "security issues?"
+askclaude review --git-diff 3 "review these commits"
+cat plan.md | askclaude review "is this consistent?"
 ```
 
 ### Modes
 
-| Mode | Modele | Usage |
-|------|--------|-------|
-| `review` (defaut) | Sonnet 4-6 | Revue detaillee, critique structuree |
-| `quick` | Haiku 4-5 | Avis rapide, 3 lignes max |
+| Mode | Model | Use case |
+|------|-------|----------|
+| `review` (default) | Sonnet 4-6 | Detailed review, structured critique |
+| `quick` | Haiku 4-5 | Quick feedback, 3 lines max |
 
 ### Options
 
-| Option | Effet |
-|--------|-------|
-| `-m, --model` | Forcer le modele (haiku\|sonnet) |
-| `-f, --file PATH` | Inclure un fichier dans le contexte |
-| `-g, --git-diff N` | git diff HEAD~N comme contexte |
-| `-t, --template NAME` | Template de prompt specialise |
-| `--cost` | Afficher le cout estime |
-| `--history` | Voir l'historique des appels |
+| Option | Effect |
+|--------|--------|
+| `-m, --model` | Force model (haiku\|sonnet) |
+| `-f, --file PATH` | Include file content in context |
+| `-g, --git-diff N` | git diff HEAD~N as context |
+| `-t, --template NAME` | Specialized prompt template |
+| `--cost` | Show estimated cost |
+| `--history` | Show call history |
 
 ### Templates
 
-Passe `-t security` ou `-t architecture` pour des analyses specialisees.
+Use `-t security` or `-t architecture` for specialized analysis.
 
-| Template | Usage |
-|----------|-------|
-| `default` | Avis general (forces/faiblesses/suggestions) |
-| `security` | Audit securite (injection, auth, donnees, etc.) |
-| `architecture` | Analyse archi (couplage, flux, scalabilite) |
+| Template | Use case |
+|----------|----------|
+| `default` | General feedback (strengths/weaknesses/suggestions) |
+| `security` | Security audit (injection, auth, data, etc.) |
+| `architecture` | Architecture analysis (coupling, flow, scalability) |
 
-## Integration Vibe
+## Vibe Integration
 
-Si tu utilise [Mistral Vibe](https://github.com/mistralai/vibe), ce dossier est un skill pret a l'emploi :
+If you use [Mistral Vibe](https://github.com/mistralai/vibe), this folder is a ready-to-use skill:
 
 ```bash
-# Copie ou lie dans tes skills Vibe
 ln -sf ~/.vibe/skills/askclaude ~/.vibe/skills/askclaude
 ```
 
-La SKILL.md permet d'invoquer `askclaude` depuis Vibe avec des declencheurs comme "demande a claude" ou "second avis".
+The `SKILL.md` lets you invoke `askclaude` from Vibe using triggers like "ask claude" or "second opinion".
 
-## Licence
+## License
 
 MIT

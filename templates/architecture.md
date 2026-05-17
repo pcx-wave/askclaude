@@ -1,9 +1,9 @@
-Analyse architecturale. Évalue :
-1. Couplage / cohésion
-2. Séparation des responsabilités
-3. Flux de données (data flow)
-4. Points de défaillance uniques (SPOF)
-5. Scalabilité
-6. Maintenabilité
+Architecture analysis. Evaluate:
+1. Coupling / cohesion
+2. Separation of concerns
+3. Data flow
+4. Single points of failure (SPOF)
+5. Scalability
+6. Maintainability
 
-Pour chaque point : note /10 + justification + suggestion si < 7.
+For each point: score /10 + justification + suggestion if < 7.

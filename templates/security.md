@@ -1,9 +1,9 @@
-Analyse de sécurité. Vérifie point par point :
+Security analysis. Check point by point:
 1. Injection (XSS, SQLi, command injection)
-2. Authentification / autorisation
-3. Données sensibles (secrets, PII)
-4. Validation des entrées
-5. Headers de sécurité
-6. Dépendances connues vulnérables
+2. Authentication / authorization
+3. Sensitive data (secrets, PII)
+4. Input validation
+5. Security headers
+6. Known vulnerable dependencies
 
-Pour chaque risque : criticité (H/M/L) + ligne concernée + correctif.
+For each risk: severity (H/M/L) + affected line + fix.

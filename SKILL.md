@@ -1,6 +1,6 @@
 ---
 name: askclaude
-description: Soumet un plan, du code, ou une question à Claude Code pour obtenir un second avis. Utilisez ce skill quand vous voulez confronter l'approche proposée par Vibe avec l'opinion de Claude, ou pour tout avis externe.
+description: Submit a plan, code, or question to Claude Code for a second opinion. Use this skill when you want to challenge Vibe's proposed approach with Claude's opinion, or for any external review.
 user-invocable: true
 allowed-tools:
   - bash
@@ -10,54 +10,54 @@ allowed-tools:
 
 # AskClaude Skill
 
-Délègue à `askclaude` — CLI bash installée séparément (voir README).
+Delegates to `askclaude` — a standalone bash CLI (see README).
 
-## Usage dans Vibe
+## Usage in Vibe
 
 ```bash
-askclaude review "que penses-tu de ce plan ?"
-askclaude quick --file script.py "bugs ?"
-askclaude review --git-diff 3 --template security "review ce commit"
-echo "$CONTEXT" | askclaude review "est-ce cohérent ?"
-askclaude review --model haiku "avis rapide mais complet"
+askclaude review "what do you think of this plan?"
+askclaude quick --file script.py "bugs?"
+askclaude review --git-diff 3 --template security "review this commit"
+echo "$CONTEXT" | askclaude review "is this consistent?"
+askclaude review --model haiku "quick but thorough feedback"
 ```
 
-Pas besoin de construire le contexte manuellement — le script s'en charge.
-Afficher la réponse brute de Claude. L'utilisateur veut son avis, pas un résumé.
+No need to build context manually — the script handles it.
+Display Claude's raw response. The user wants their opinion, not a summary.
 
 ## Installation
 
 ```bash
-# Depuis les sources du skill
+# From the skill sources
 ln -sf ~/.vibe/skills/askclaude/askclaude ~/.local/bin/askclaude
 
-# Ou depuis GitHub (quand publié)
-# curl -sS https://raw.githubusercontent.com/.../askclaude > ~/.local/bin/askclaude
-# chmod +x ~/.local/bin/askclaude
+# Or from GitHub
+curl -sS https://raw.githubusercontent.com/pcx-wave/askclaude/main/askclaude > ~/.local/bin/askclaude
+chmod +x ~/.local/bin/askclaude
 ```
 
-Prérequis : `claude` CLI installé (`npm i -g @anthropic-ai/claude-code`).
+Prerequisite: `claude` CLI installed (`npm i -g @anthropic-ai/claude-code`).
 
-## Référence rapide
+## Quick reference
 
-| Commande | Effet |
+| Command | Effect |
 |----------|-------|
-| `askclaude review "..."` | Revue détaillée, Sonnet 4-6 |
-| `askclaude quick "..."` | Avis rapide, Haiku 4-5, --brief |
-| `askclaude --model haiku` | Forcer Haiku |
-| `askclaude --file path` | Inclure un fichier dans le contexte |
-| `askclaude --git-diff 3` | Contexte = git diff HEAD~3 |
-| `askclaude --template security` | Template spécialisé |
-| `askclaude --cost` | Afficher le coût estimé |
-| `askclaude --history` | Voir l'historique |
-| `askclaude --help` | Aide complète |
+| `askclaude review "..."` | Detailed review, Sonnet 4-6 |
+| `askclaude quick "..."` | Quick feedback, Haiku 4-5, --brief |
+| `askclaude --model haiku` | Force Haiku |
+| `askclaude --file path` | Include file in context |
+| `askclaude --git-diff 3` | Context = git diff HEAD~3 |
+| `askclaude --template security` | Specialized template |
+| `askclaude --cost` | Show estimated cost |
+| `askclaude --history` | View history |
+| `askclaude --help` | Full help |
 
-## Déclencheurs
+## Triggers
 
-- "demande à claude"
-- "avis de claude"
+- "ask claude"
+- "claude's opinion"
 - "askclaude"
-- "second avis"
-- "quest-ce que claude en pense"
-- "soumet à claude"
+- "second opinion"
+- "what does claude think"
+- "submit to claude"
 - "review by claude"
